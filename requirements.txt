@@ -1,0 +1,11 @@
+pdfminer.six>=20221105
+phonenumbers>=8.13.0
+thefuzz>=0.20.0
+python-Levenshtein>=0.21.0
+requests>=2.31.0
+python-dateutil>=2.8.2
+google-genai>=0.5.0
+pycountry>=22.3.5
+pytest>=7.4.0
+pydantic>=2.4.0
+rich>=13.6.0

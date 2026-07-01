@@ -1,0 +1,12 @@
+{
+  "fields": [
+    { "path": "candidate_name", "from": "full_name", "type": "string" },
+    { "path": "primary_email", "from": "emails[0]", "type": "string" },
+    { "path": "country_code", "from": "location.country", "type": "string" },
+    { "path": "top_skill", "from": "skills[0].name", "type": "string" },
+    { "path": "all_skills", "from": "skills[].name", "type": "string[]" },
+    { "path": "missing_data_test", "from": "experience[99].title", "type": "string" }
+  ],
+  "include_confidence": false,
+  "on_missing": "omit"
+}

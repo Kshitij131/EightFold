@@ -1,0 +1,470 @@
+{
+  "csv": {
+    "full_name": "Jane Smith",
+    "emails": [
+      "jane.smith.data@example.com"
+    ],
+    "phones": [
+      "+14155550198"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Engineer",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "TechFlow Inc.",
+        "title": "Data Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": []
+  },
+  "resume": {
+    "full_name": "Jane A. Smith",
+    "emails": [
+      "jane.smith.data@example.com"
+    ],
+    "phones": [
+      "+14155550198"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": "WA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": 5,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "Python"
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "SQL"
+      },
+      {
+        "name": "Apache Spark",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "Apache Spark"
+      },
+      {
+        "name": "Snowflake",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "Snowflake"
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "AWS"
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "Docker"
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ],
+        "evidence_snippet": "Kubernetes"
+      }
+    ],
+    "experience": [
+      {
+        "company": "TechFlow Inc.",
+        "title": "Data Engineer",
+        "start": "2021-01",
+        "end": null,
+        "summary": "Engineered real-time streaming pipelines using Apache Spark and AWS. Reduced data processing latency by 40% across all downstream applications."
+      },
+      {
+        "company": "DataCorp LLC",
+        "title": "Junior Data Analyst",
+        "start": "2018-06",
+        "end": "2020-12",
+        "summary": "Designed interactive dashboards and maintained legacy SQL databases."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Washington",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    ]
+  },
+  "github": {
+    "source": "github",
+    "status": "not_provided"
+  },
+  "notes": {
+    "source": "notes",
+    "status": "not_provided"
+  },
+  "merged": {
+    "candidate_id": "dc19ab235614036f",
+    "full_name": "Jane A. Smith",
+    "emails": [
+      "jane.smith.data@example.com"
+    ],
+    "phones": [
+      "+14155550198"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Engineer",
+    "years_experience": 5,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Apache Spark",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Snowflake",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "TechFlow Inc.",
+        "title": "Data Engineer",
+        "start": "2021-01",
+        "end": null,
+        "summary": "Engineered real-time streaming pipelines using Apache Spark and AWS. Reduced data processing latency by 40% across all downstream applications."
+      },
+      {
+        "company": "DataCorp LLC",
+        "title": "Junior Data Analyst",
+        "start": "2018-06",
+        "end": "2020-12",
+        "summary": "Designed interactive dashboards and maintained legacy SQL databases."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Washington",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "structured_field",
+        "confidence": 0.765
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "headline",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "years_experience",
+        "source": "resume",
+        "method": "structured_field",
+        "confidence": 0.9
+      },
+      {
+        "field": "location",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.578
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merge_all",
+        "confidence": 0.72
+      },
+      {
+        "field": "experience",
+        "source": "resume",
+        "method": "structured_field (Evidence: 'TechFlow Inc. - Data Engineer\nJanuary 2021 - Present\n- Engineered real-time streaming pipelines using Apache Spark and AWS.\n- Reduced data processing latency by 40% across all downstream applications. | DataCorp LLC - Junior Data Analyst\nJune 2018 - December 2020\n- Designed interactive dashboards and maintained legacy SQL databases.')",
+        "confidence": 0.612
+      },
+      {
+        "field": "education",
+        "source": "resume",
+        "method": "structured_field (Evidence: 'University of Washington\nB.S. in Computer Science\nGraduated: 2018')",
+        "confidence": 0.9
+      }
+    ],
+    "overall_confidence": 0.7262
+  },
+  "projected": {
+    "candidate_id": "dc19ab235614036f",
+    "full_name": "Jane A. Smith",
+    "emails": [
+      "jane.smith.data@example.com"
+    ],
+    "phones": [
+      "+14155550198"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Engineer",
+    "years_experience": 5,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Apache Spark",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Snowflake",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.72,
+        "sources": [
+          "resume"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "TechFlow Inc.",
+        "title": "Data Engineer",
+        "start": "2021-01",
+        "end": null,
+        "summary": "Engineered real-time streaming pipelines using Apache Spark and AWS. Reduced data processing latency by 40% across all downstream applications."
+      },
+      {
+        "company": "DataCorp LLC",
+        "title": "Junior Data Analyst",
+        "start": "2018-06",
+        "end": "2020-12",
+        "summary": "Designed interactive dashboards and maintained legacy SQL databases."
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Washington",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      }
+    ],
+    "overall_confidence": 0.7262,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "structured_field",
+        "confidence": 0.765
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "headline",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "years_experience",
+        "source": "resume",
+        "method": "structured_field",
+        "confidence": 0.9
+      },
+      {
+        "field": "location",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.578
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merge_all",
+        "confidence": 0.72
+      },
+      {
+        "field": "experience",
+        "source": "resume",
+        "method": "structured_field (Evidence: 'TechFlow Inc. - Data Engineer\nJanuary 2021 - Present\n- Engineered real-time streaming pipelines using Apache Spark and AWS.\n- Reduced data processing latency by 40% across all downstream applications. | DataCorp LLC - Junior Data Analyst\nJune 2018 - December 2020\n- Designed interactive dashboards and maintained legacy SQL databases.')",
+        "confidence": 0.612
+      },
+      {
+        "field": "education",
+        "source": "resume",
+        "method": "structured_field (Evidence: 'University of Washington\nB.S. in Computer Science\nGraduated: 2018')",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "pipeline_meta": {
+    "sources_succeeded": [
+      "csv",
+      "resume"
+    ],
+    "sources_failed": [],
+    "total_sources_provided": 2,
+    "config_used": "default",
+    "warnings": [
+      "Unknown skill 'Snowflake' kept as 'Snowflake'."
+    ],
+    "elapsed_seconds": 25.117
+  }
+}

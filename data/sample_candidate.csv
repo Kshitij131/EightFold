@@ -1,0 +1,4 @@
+name,email,phone,current_company,title,location
+John Doe,john.doe@example.com,+1-555-234-5678,Acme Corp,Senior Software Engineer,"San Francisco, CA, US"
+Jane Smith,jane.smith@techstart.io,(415) 555-9012,TechStart Inc,Product Manager,"New York, NY"
+Raj Patel,raj.p@dataflow.co,+91 98765 43210,DataFlow Systems,Data Scientist,"Bangalore, India"

@@ -1,0 +1,21 @@
+Recruiter call with John Doe on June 15, 2024.
+
+Contact: john.doe@example.com, phone: +1-555-234-5678
+
+Currently a Senior Software Engineer at Acme Corp. Has about 8 years of experience
+in backend development. Strong in Python, Django, AWS, and PostgreSQL. Has also
+worked with Docker and Kubernetes in production environments.
+
+Previous role was at TechVentures Inc as a Software Engineer from 2018 to 2021.
+Before that, he was a Junior Developer at StartupXYZ from 2016 to 2018.
+
+Education: B.Tech in Computer Science from IIT Delhi, graduated 2016.
+
+Location: San Francisco, CA
+
+LinkedIn: https://linkedin.com/in/johndoe
+GitHub: https://github.com/johndoe
+
+Notes: Very articulate, good communicator. Looking for a lead/architect role.
+Salary expectations in the 180-220k range. Open to remote work.
+Available to start in 2 weeks notice.

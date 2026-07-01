@@ -1,0 +1,341 @@
+{
+  "csv": {
+    "full_name": "John Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": []
+  },
+  "resume": {
+    "source": "resume",
+    "status": "not_provided"
+  },
+  "github": {
+    "source": "github",
+    "status": "not_provided"
+  },
+  "notes": {
+    "full_name": "John Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ],
+        "evidence_snippet": "Strong in Python, Django, AWS, and PostgreSQL."
+      },
+      {
+        "name": "Django",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ],
+        "evidence_snippet": "Strong in Python, Django, AWS, and PostgreSQL."
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ],
+        "evidence_snippet": "Strong in Python, Django, AWS, and PostgreSQL."
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ],
+        "evidence_snippet": "Strong in Python, Django, AWS, and PostgreSQL."
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ],
+        "evidence_snippet": "Has also worked with Docker and Kubernetes in production environments."
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ],
+        "evidence_snippet": "Has also worked with Docker and Kubernetes in production environments."
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "TechVentures Inc",
+        "title": "Software Engineer",
+        "start": "2018",
+        "end": "2021",
+        "summary": null
+      },
+      {
+        "company": "StartupXYZ",
+        "title": "Junior Developer",
+        "start": "2016",
+        "end": "2018",
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2016
+      }
+    ]
+  },
+  "merged": {
+    "candidate_id": "282f701dd838b738",
+    "full_name": "John Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Django",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "TechVentures Inc",
+        "title": "Software Engineer",
+        "start": "2018",
+        "end": "2021",
+        "summary": null
+      },
+      {
+        "company": "StartupXYZ",
+        "title": "Junior Developer",
+        "start": "2016",
+        "end": "2018",
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech",
+        "field": "Computer Science",
+        "end_year": 2016
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "headline",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "location",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "links.linkedin",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes",
+        "method": "merge_all",
+        "confidence": 0.8
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_notes",
+        "method": "structured_field (Evidence: 'Currently a Senior Software Engineer at Acme Corp. | Previous role was at TechVentures Inc as a Software Engineer from 2018 to 2021. | Before that, he was a Junior Developer at StartupXYZ from 2016 to 2018.')",
+        "confidence": 0.408
+      },
+      {
+        "field": "education",
+        "source": "recruiter_notes",
+        "method": "structured_field (Evidence: 'B.Tech in Computer Science from IIT Delhi, graduated 2016.')",
+        "confidence": 0.6
+      }
+    ],
+    "overall_confidence": 0.6884
+  },
+  "projected": {
+    "candidate_name": "John Doe",
+    "primary_email": "john.doe@example.com",
+    "country_code": "US",
+    "top_skill": "Python",
+    "all_skills": [
+      "Python",
+      "Django",
+      "AWS",
+      "PostgreSQL",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  "pipeline_meta": {
+    "sources_succeeded": [
+      "csv",
+      "recruiter_notes"
+    ],
+    "sources_failed": [],
+    "total_sources_provided": 2,
+    "config_used": "./configs/custom_schema.json",
+    "warnings": [
+      "Phone is possible but not strictly valid: +1-555-234-5678",
+      "Phone is possible but not strictly valid: +1-555-234-5678"
+    ],
+    "elapsed_seconds": 2.865
+  }
+}

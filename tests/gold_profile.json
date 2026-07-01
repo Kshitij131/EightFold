@@ -1,0 +1,303 @@
+{
+  "csv": {
+    "full_name": "John Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": []
+  },
+  "resume": {
+    "source": "resume",
+    "status": "not_provided"
+  },
+  "github": {
+    "source": "github",
+    "status": "not_provided"
+  },
+  "notes": {
+    "full_name": null,
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Backend Development",
+        "confidence": 0.4,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": []
+  },
+  "merged": {
+    "candidate_id": "282f701dd838b738",
+    "full_name": "John Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Backend Development",
+        "confidence": 0.4,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "headline",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "location",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "links.linkedin",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes",
+        "method": "merge_all",
+        "confidence": 0.4
+      },
+      {
+        "field": "experience",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      }
+    ],
+    "overall_confidence": 0.7075
+  },
+  "projected": {
+    "candidate_id": "282f701dd838b738",
+    "full_name": "John Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [
+      "+15552345678"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Backend Development",
+        "confidence": 0.4,
+        "sources": [
+          "recruiter_notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "overall_confidence": 0.7075,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.7225
+      },
+      {
+        "field": "headline",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "location",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      },
+      {
+        "field": "links.github",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "links.linkedin",
+        "source": "recruiter_notes",
+        "method": "structured_field",
+        "confidence": 0.6
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_notes",
+        "method": "merge_all",
+        "confidence": 0.4
+      },
+      {
+        "field": "experience",
+        "source": "csv",
+        "method": "structured_field",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "pipeline_meta": {
+    "sources_succeeded": [
+      "csv",
+      "recruiter_notes"
+    ],
+    "sources_failed": [],
+    "total_sources_provided": 2,
+    "config_used": "default",
+    "warnings": [
+      "Phone is possible but not strictly valid: +1-555-234-5678",
+      "GEMINI_API_KEY not set. Falling back to regex-based notes extraction.",
+      "Used regex fallback for notes extraction (no LLM).",
+      "Phone is possible but not strictly valid: +15552345678",
+      "Unknown skill 'backend development' kept as 'Backend Development'."
+    ],
+    "elapsed_seconds": 0.004
+  }
+}
